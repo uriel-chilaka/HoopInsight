@@ -1,0 +1,5 @@
+nba_api==1.12.0
+numpy==2.5.4
+pandas==3.1.0
+streamlit==1.67.0
+truststore==0.10.5

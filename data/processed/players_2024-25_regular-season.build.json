@@ -1,0 +1,14 @@
+{
+  "built_from": [
+    {
+      "file": "2024-25_regular-season_20261026T165606Z.json",
+      "sha256": "3bd21076a2fde4b75ce70023f4c07cc633d811cfe08fce65a1c75bb653dfccd5"
+    },
+    {
+      "file": "2024-25_regular-season_20261127T173509Z.json",
+      "sha256": "80279eb76416b120f832ed1887bad19fb9694d1fe84dd4e7c03f935393ee8513"
+    }
+  ],
+  "rows": 569,
+  "columns": 38
+}

@@ -1,0 +1,15 @@
+{
+  "source": "NBA.com stats API via nba_api",
+  "endpoint": "playercareerstats",
+  "request_url": "https://stats.nba.com/stats/playercareerstats?LeagueID=00&PerMode=Totals&PlayerID=203897",
+  "request_parameters": {
+    "PlayerID": 203897,
+    "PerMode": "Totals",
+    "LeagueID": "00"
+  },
+  "retrieved_at_utc": "2026-10-28T12:17:00.359984+00:00",
+  "nba_api_version": "1.12.0",
+  "raw_file": "203897_20261028T121700Z.json",
+  "raw_sha256": "a23119354b09d553c3fadac3d4b09e6e000b73b6d96a48ac75568d425c35c26f",
+  "raw_size_bytes": 13021
+}
